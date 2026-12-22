@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Gridlight</string>
+    <string name="title_activity_main">Gridlight</string>
+    <string name="package_name">com.toadstu.gridlight</string>
+    <string name="custom_url_scheme">com.toadstu.gridlight</string>
+</resources>

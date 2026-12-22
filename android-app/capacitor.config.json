@@ -1,0 +1,12 @@
+{
+  "appId": "com.toadstu.gridlight",
+  "appName": "Gridlight",
+  "webDir": "www",
+  "server": {
+    "url": "https://light-mykolaiv.onrender.com",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
